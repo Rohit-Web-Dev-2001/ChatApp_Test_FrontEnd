@@ -1,7 +1,6 @@
 "use client";
 import React, { useContext, useEffect, useState } from "react";
 import Image from "next/image";
-import Jhamb from "../../Images/Jhamb.jpg";
 import styles from "./Css/Style.css";
 import useSignin from "@/app/hooks/useLogin";
 import { AuthContext } from "@/app/Context/AuthContext";

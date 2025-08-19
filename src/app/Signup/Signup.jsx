@@ -4,7 +4,6 @@ import style from "./Styles/style.css";
 import useSignup from "../hooks/useSignup";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
-import ProfilePic from "../Images/Dangi.jpg";
 const Signup = () => {
   const { isLoading, signup } = useSignup();
   const [imagePreview, setImagePreview] = useState(null);

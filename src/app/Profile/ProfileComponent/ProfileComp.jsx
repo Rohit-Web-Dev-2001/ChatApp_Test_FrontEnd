@@ -3,7 +3,6 @@ import React, { useCallback, useContext, useState, useEffect } from "react";
 import Style from "./style.css";
 import Image from "next/image";
 import { AuthContext } from "@/app/Context/AuthContext";
-import UnkownAuth from "../../Images/UnkownAuth.jpg";
 const ProfileComp = ({ UserIndentification }) => {
   const { AuthData } = useContext(AuthContext);
 
